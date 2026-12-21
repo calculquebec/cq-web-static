@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Calcul Québec — Fermeture temporaire</title>
+  <style>
+    :root {
+      --bleu-fonce: #013d5b;
+      --bleu-bouton: #6095c1;
+      --ombre: 1, 61, 91; /* composantes RGB de --bleu-fonce */
+    }
+
+    * { box-sizing: border-box; }
+
+    /* ---------- Base ---------- */
+    body {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+      font-family: Roboto, Arial, sans-serif;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    img { display: block; max-width: 100%; height: auto; }
+
+    h1 {
+      margin: 2em 0 2em 0;
+      text-align: center;
+      font-size: 1.6em;
+      font-weight: 500;
+      color: var(--bleu-fonce);
+    }
+
+    /* ---------- Boutons ---------- */
+    .boutons {
+      display: flex;
+      justify-content: center;
+      gap: 1em;
+      margin-bottom: 2rem;
+    }
+
+    .bouton {
+      flex: 1 1 0;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6em;
+      padding: 0.9em 0.8em;
+      font-size: 14px;
+      line-height: 1.25;
+      text-align: center;
+      text-decoration: none;
+      color: #fff;
+      background-color: var(--bleu-bouton);
+      border: 2px solid var(--bleu-bouton);
+      border-radius: 7px;
+      box-shadow: 0 4px 12px rgba(var(--ombre), 0.3);
+      transition: transform .2s ease, box-shadow .2s ease,
+                  background-color .2s ease, color .2s ease;
+    }
+
+    .bouton:hover,
+    .bouton:focus-visible {
+      color: var(--bleu-bouton);
+      background-color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(var(--ombre), 0.4);
+    }
+
+    .bouton:focus-visible {
+      outline: 3px solid var(--bleu-fonce);
+      outline-offset: 3px;
+    }
+
+    /* Français au-dessus, anglais en italique dessous */
+    .bouton span span { display: block; font-weight: 700; }
+    .bouton .en { font-style: italic; }
+
+    .icone {
+      flex-shrink: 0;
+      width: 1em;
+      height: 1em;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* ---------- Pied de page ---------- */
+    footer {
+      margin-top: 3rem;
+      border-top: 2px solid var(--bleu-fonce);
+    }
+
+    /* ---------- Mobile ---------- */
+    @media (max-width: 640px) {
+      body { padding: 12px; }
+
+      .boutons {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5em;
+      }
+
+      .bouton {
+        flex: none;
+        width: 100%;
+        max-width: 340px;
+        font-size: 16px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bouton { transition: none; }
+      .bouton:hover,
+      .bouton:focus-visible { transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Icône de lien externe -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="lien-externe" viewBox="0 0 24 24">
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+      <polyline points="15 3 21 3 21 9"/>
+      <line x1="10" y1="14" x2="21" y2="3"/>
+    </symbol>
+  </svg>
+
+  <header>
+    <img src="images/banniere.png" alt="logo de Calcul Québec">
+  </header>
+
+  <main>
+    <h1><strong>Fermé pour les fêtes</strong> (de retour à partir du 5 janvier 2027)<br/><i lang="en"><strong>Closed for the holidays</strong> (Back starting January 5, 2027)</i></h1>
+
+    <nav class="boutons" aria-label="Liens utiles — Useful links">
+
+      <a class="bouton" href="https://status.alliancecan.ca/"
+         target="_blank" rel="noopener noreferrer">
+        <span>
+          <span>État des serveurs</span>
+          <span class="en" lang="en">Server Status</span>
+        </span>
+        <svg class="icone" aria-hidden="true"><use href="#lien-externe"/></svg>
+      </a>
+
+      <a class="bouton" href="https://docs.alliancecan.ca/wiki/Technical_documentation"
+         target="_blank" rel="noopener noreferrer">
+        <span>
+          <span>Wiki technique</span>
+          <span class="en" lang="en">Technical Wiki</span>
+        </span>
+        <svg class="icone" aria-hidden="true"><use href="#lien-externe"/></svg>
+      </a>
+
+      <a class="bouton" href="https://www.eventbrite.ca/fr_CA/o/calcul-quebec-8295332683"
+         target="_blank" rel="noopener noreferrer">
+        <span>
+          <span>Prochaines formations</span>
+          <span class="en" lang="en">Upcoming Workshops</span>
+        </span>
+        <svg class="icone" aria-hidden="true"><use href="#lien-externe"/></svg>
+      </a>
+
+    </nav>
+  </main>
+
+<footer></footer>
+
+</body>
+</html>
